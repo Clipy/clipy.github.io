@@ -5,6 +5,17 @@
     <link>https://clipy-app.com/appcast.xml</link>
     <description>Clipy update changelog.</description>
     <item>
+        <title>Clipy 2.0.0</title>
+        <pubDate>Sun, 27 Dec 2026 20:29:32 +0900</pubDate>
+        <sparkle:version>2.0.0</sparkle:version>
+        <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        <sparkle:releaseNotesLink xml:lang="en">https://clipy-app.com/releasenotes/2.0.0.en.html</sparkle:releaseNotesLink>
+        <sparkle:releaseNotesLink xml:lang="ja">https://clipy-app.com/releasenotes/2.0.0.ja.html</sparkle:releaseNotesLink>
+        <enclosure url="https://github.com/Clipy/Clipy/releases/download/2.0.0/Clipy_2.0.0.dmg" length="16012434" type="application/octet-stream" sparkle:edSignature="r1JaDZGkMGAif8GVczwxNtTYhpdvwKRpICZgw2edq7+rqP5sASbJQSlwFl//NdtFdlvOXDCicW2LY3P1QZCxDA==" sparkle:dsaSignature="MCwCFApPYWNPgDhl5pL20Bj/Sv/rSeLTAhQFXwrSEXImudvU86pUQ+uzc9luMA=="/>
+    </item>
+
+    <item>
       <title>Clipy 1.4.2</title>
       <pubDate>Sun, 15 Nov 2026 18:55:50 +0900</pubDate>
       <sparkle:version>1.4.2</sparkle:version>
