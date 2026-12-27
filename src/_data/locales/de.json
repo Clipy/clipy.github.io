@@ -16,6 +16,9 @@
     "clipboardHistory": {
       "alt": "Zwischenablageverlauf"
     },
+    "search": {
+      "alt": "Suchergebnisse aus dem Zwischenablageverlauf und den Textbausteinen"
+    },
     "snippets": {
       "alt": "Textbaustein-Editor"
     }

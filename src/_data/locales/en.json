@@ -16,6 +16,9 @@
     "clipboardHistory": {
       "alt": "Clipboard history"
     },
+    "search": {
+      "alt": "Search results from clipboard history and snippets"
+    },
     "snippets": {
       "alt": "Snippet editor"
     }

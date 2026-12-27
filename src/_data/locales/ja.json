@@ -16,6 +16,9 @@
     "clipboardHistory": {
       "alt": "クリップボード履歴"
     },
+    "search": {
+      "alt": "クリップボード履歴とスニペットの検索結果"
+    },
     "snippets": {
       "alt": "スニペットエディター"
     }

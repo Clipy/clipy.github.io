@@ -16,6 +16,9 @@
     "clipboardHistory": {
       "alt": "剪贴板历史记录"
     },
+    "search": {
+      "alt": "剪贴板历史记录和文本片段的搜索结果"
+    },
     "snippets": {
       "alt": "文本片段编辑器"
     }

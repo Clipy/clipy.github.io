@@ -16,6 +16,9 @@
     "clipboardHistory": {
       "alt": "Histórico da área de transferência"
     },
+    "search": {
+      "alt": "Resultados da pesquisa no histórico da área de transferência e nos snippets"
+    },
     "snippets": {
       "alt": "Editor de snippets"
     }
