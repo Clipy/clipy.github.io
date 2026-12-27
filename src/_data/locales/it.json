@@ -16,6 +16,9 @@
     "clipboardHistory": {
       "alt": "Cronologia degli appunti"
     },
+    "search": {
+      "alt": "Risultati della ricerca nella cronologia degli appunti e negli snippet"
+    },
     "snippets": {
       "alt": "Editor degli snippet"
     }
